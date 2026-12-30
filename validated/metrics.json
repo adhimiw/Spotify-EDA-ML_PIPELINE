@@ -1,0 +1,31 @@
+{
+  "train": 6562,
+  "test": 2017,
+  "test_artists": 505,
+  "test_albums": 1125,
+  "features": [
+    "track_duration_min",
+    "track_number",
+    "album_total_tracks",
+    "explicit",
+    "release_year",
+    "release_month",
+    "release_weekday",
+    "album_type"
+  ],
+  "cv_mae": 17.997107568009575,
+  "parameters": {
+    "histgradientboostingregressor__max_iter": 120,
+    "histgradientboostingregressor__max_leaf_nodes": 7
+  },
+  "model": {
+    "R2": 0.13021708012220767,
+    "MAE": 16.74776451155857,
+    "RMSE": 21.44858675842854
+  },
+  "baseline": {
+    "R2": -0.0038652818344255824,
+    "MAE": 18.810421309149586,
+    "RMSE": 23.042572451912783
+  }
+}

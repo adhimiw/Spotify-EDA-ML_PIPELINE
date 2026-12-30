@@ -8,3 +8,12 @@ Thumbs.db
 # Optional model artifacts
 models/*.pkl
 models/*.joblib
+
+# Local downloads, secrets and reproducible model outputs
+/drive/
+.env
+.env.*
+*.pem
+*.joblib
+/validated/holdout.csv
+/data/*.parquet
